@@ -221,6 +221,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Easy/0225-implement-stack-using-queues/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Easy/0303-range-sum-query-immutable/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -278,6 +279,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Easy/0225-implement-stack-using-queues/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Easy/0387-first-unique-character-in-a-string/) | Easy |
 | [0918-maximum-sum-circular-subarray](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 ## Union-Find
@@ -313,6 +315,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
+| [0225-implement-stack-using-queues](https://github.com/MOHAK010/Leetcode-DSA/tree/main/LeetCode/Easy/0225-implement-stack-using-queues/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
